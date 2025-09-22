@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operações Matemáticas</title>
+</head>
+<body>
+    <script>
+        var operacao = Number(window.prompt('Olá, Escolha uma operação para realizar 1. SOMA --> 2. SUBTRAÇÃO --> 3. MULTIPLICAÇÃO --> 4. DIVISÃO'))
+        var num1 = Number(window.prompt('Forneça o Número 1'))
+        var num2 = Number(window.prompt('Forneça o Número 2'))
+
+        switch (operacao){
+            case 1:
+                var resultado = num1 + num2
+                document.write('Você escolheu Soma e esse é o resultado da operação: ' + resultado)
+                break;
+            case 2:
+                var resultado = num1 - num2
+                document.write('Você escolheu Subtração e esse é o resultado da operação: ' + resultado)
+                break;
+            case 3:
+                var resultado = num1 * num2
+                document.write('Você escolheu Multiplicação e esse é o resultado da operação: ' + resultado)
+                break;
+            case 4:
+                if(num2 === 0){
+                    document.write('Erro. Não é possível dividir por zero.')
+                }else{
+                    var resultado = num1 / num2
+                    document.write('Você escolheu Divisão e esse é o resultado da operação: ' + resultado)
+                }
+                break;
+            default:
+                document.write('Opção Invália')
+        }
+    
+    </script>
+
+    
+</body>
+</html>

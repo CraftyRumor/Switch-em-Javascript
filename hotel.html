@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel - Recepção</title>
+</head>
+<body>
+    <script>
+        var acaoHospede = Number(window.prompt('Olá, digite o número correspondente ao seu pedido: 1. Fazer Check-in --> 2. Serviço de Quarto --> 3. Fazer pedido'))
+
+        var garcom = 'Anderson'
+        var camareira =  'Andreia'
+
+        switch (acaoHospede){
+            case 1:
+                document.write('Ótimo, a recepção já recebeu seu atendimento e fará seu Check-In em breve. Aguarde!')
+                break;
+            case 2:
+                document.write('Seu serviço de quarto foi solicitado, atende-se a campainha. '  + camareira + ' irá atendê-lo.')
+                break;
+            case 3:
+                document.write('Em segundos o garçom ' + garcom + ' irá tirar seu pedido, Aguarde!')
+                break;
+            default:
+                document.write('Opção Invália')
+        }
+    
+    </script>
+</body>
+</html>
